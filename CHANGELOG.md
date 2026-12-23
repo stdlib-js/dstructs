@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-15)
+## Unreleased (2026-12-23)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`4b083ba`](https://github.com/stdlib-js/stdlib/commit/4b083ba4436777c27e32409c5c6d6860f8705cb9) - preserve direction in `dstructs/doubly-linked-list` iterators [(#17825)](https://github.com/stdlib-js/stdlib/pull/17825)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`4b083ba`](https://github.com/stdlib-js/stdlib/commit/4b083ba4436777c27e32409c5c6d6860f8705cb9) - **fix:** preserve direction in `dstructs/doubly-linked-list` iterators [(#17825)](https://github.com/stdlib-js/stdlib/pull/17825) _(by Abhay Siri A M)_
 -   [`f9691b2`](https://github.com/stdlib-js/stdlib/commit/f9691b2086e0407d16a92e14fe72f92f87863fa6) - **test:** ensure backward compatibility in test assertion [(#13783)](https://github.com/stdlib-js/stdlib/pull/13783) _(by Philipp Burckhardt, Athan Reines)_
 
 </details>
@@ -24,8 +35,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Athan Reines
 -   Philipp Burckhardt
 
